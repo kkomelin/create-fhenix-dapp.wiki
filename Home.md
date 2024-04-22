@@ -2,7 +2,7 @@
 
 // Tested on Linux/Ubuntu 22.04, node 20.11.1, pnpm 9.0.5
 
-1) `git clone git@github.com:kkomelin/create-fhenix-dapp.git && cd create-fhenix-dapp && pnpm i`
+1) `git clone https://github.com/kkomelin/create-fhenix-dapp.git && cd create-fhenix-dapp && pnpm i`
 2) `pnpm build-and-cli:dev` - accept all default options
 3) `cd my-fhenix-dapp-example`
 4) `pnpm chain:start && pnpm deploy:contracts`
